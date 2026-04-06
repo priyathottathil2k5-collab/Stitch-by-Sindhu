@@ -1,0 +1,305 @@
+body {
+  margin: 0;
+  font-family: "Segoe UI", sans-serif;
+  background: #fdf6ec;
+  color: #333;
+}
+
+/* HEADER */
+header {
+  background: linear-gradient(135deg, #046307, #fbfffe);
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+
+/* NAVBAR */
+nav {
+  background: #0a8f3d;
+  padding: 12px;
+  text-align: center;
+  position: sticky;
+  top: 0;
+}
+
+nav a {
+  color: white;
+  margin: 12px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  color: #ffe8c2;
+}
+
+/* HERO SECTION */
+.hero {
+  height: 60vh;
+  background:
+    linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+    url("coverpage.jpg");
+  background-size: cover;
+  background-position: center;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  text-align: center;
+}
+
+.hero h1 {
+  font-size: 50px;
+}
+
+.hero p {
+  font-size: 20px;
+}
+
+.btn {
+  background: #0a8f3d;
+  color: white;
+  padding: 12px 25px;
+  border: none;
+  margin-top: 15px;
+  border-radius: 25px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: #046307;
+}
+
+/* CONTENT */
+.container {
+  padding: 40px;
+}
+
+h1,
+h2 {
+  color: #046307;
+}
+
+/* CARDS */
+.card {
+  background: white;
+  padding: 20px;
+  margin: 20px 0;
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+/* TABLE */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+th {
+  background: #0a8f3d;
+  color: white;
+}
+
+th,
+td {
+  padding: 12px;
+  border: 1px solid #ddd;
+}
+
+/* GALLERY */
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 15px;
+}
+
+.gallery div {
+  background: #eee;
+  height: 220px;
+  border-radius: 15px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: bold;
+  color: #777;
+  transition: 0.3s;
+}
+
+.gallery div:hover {
+  background: #0a8f3d;
+  color: white;
+}
+
+/* TESTIMONIAL */
+.testimonial {
+  background: white;
+  padding: 20px;
+  border-left: 6px solid #0a8f3d;
+  margin: 15px 0;
+  border-radius: 10px;
+  font-style: italic;
+  transition: 0.3s;
+}
+
+.testimonial:hover {
+  background: #e8f5e9;
+}
+
+/* FOOTER */
+footer {
+  background: #046307;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  margin-top: 30px;
+}
+/* Alt Meet Your Tailor Page - Centered Layout */
+.tailor-page-alt {
+  background-color: #f5f5dc; /* Beige background */
+  font-family: "Poppins", sans-serif;
+  color: #333;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+/* Main Container Centering */
+.main-profile-container {
+  flex: 1; /* Pushes footer to bottom */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  max-width: 800px;
+  margin: 60px auto;
+  padding: 0 20px;
+}
+
+/* Circular Photo Styling */
+.central-profile-frame {
+  position: relative;
+  width: 250px;
+  height: 250px;
+  margin-bottom: 30px;
+}
+
+.circle-shadow {
+  position: absolute;
+  top: 5px;
+  left: 5px;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.1);
+  border-radius: 50%;
+}
+
+.profile-circle {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 8px solid #556b2f; /* Olive Green Border */
+  box-shadow: 0px 5px 15px rgba(0, 0, 0, 0.2);
+  position: relative;
+  z-index: 1;
+}
+
+/* Decorative Gold Ribbon */
+.experience-ribbon {
+  position: absolute;
+  top: -15px;
+  right: -15px;
+  background: #d4af37; /* Gold/Brass Color */
+  color: white;
+  padding: 10px 20px;
+  border-radius: 20px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  z-index: 2;
+  transform: rotate(5deg);
+  box-shadow: 2px 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Centered Content Styling */
+.centered-content {
+  text-align: center;
+  color: #444;
+}
+
+.meet-title {
+  font-family: "Playfair Display", serif;
+  font-size: 3rem;
+  color: #556b2f;
+  margin-bottom: 10px;
+}
+
+.subtitle {
+  font-family: "Playfair Display", serif;
+  font-style: italic;
+  color: #556b2f;
+  font-size: 1.2rem;
+  margin-bottom: 40px;
+  opacity: 0.8;
+}
+
+.biography-text p {
+  font-size: 1.1rem;
+  line-height: 2;
+  margin-bottom: 25px;
+  font-weight: 300;
+}
+
+/* CTA Button Alt Style */
+.contact-cta {
+  margin-top: 50px;
+}
+
+.cta-btn-alt {
+  display: inline-block;
+  background-color: #556b2f; /* Olive */
+  color: white;
+  padding: 15px 30px;
+  text-decoration: none;
+  font-weight: 600;
+  border-radius: 4px;
+  transition: 0.3s ease;
+}
+
+.cta-btn-alt:hover {
+  background-color: #3e4e22; /* Darker Olive */
+  transform: scale(1.05);
+}
+
+/* Nav Styling (already established in previous iterations) */
+nav {
+  display: flex;
+  justify-content: space-between;
+  padding: 1rem 5%;
+  background: #556b2f;
+  color: #f5f5dc;
+}
+
+.nav-links a {
+  color: #f5f5dc;
+  margin-left: 1rem;
+  text-decoration: none;
+}
+
+.nav-links a.active {
+  border-bottom: 2px solid #d4af37; /* Gold bottom accent */
+}
+
+/* Footer (already established) */
+footer {
+  text-align: center;
+  padding: 30px;
+  color: #556b2f;
+}
